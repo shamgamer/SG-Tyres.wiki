@@ -1,4 +1,8 @@
+Commands Explained
+-----------
+
 the script has 3 commands the commands can be toggled and changed via the config.
+
 ------------
 
 **/fixwheels**
