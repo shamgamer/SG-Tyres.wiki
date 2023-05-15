@@ -13,6 +13,26 @@ All configs explained
 
 **Config.ABPtoggle =  (true/false)** - toggle on or off the /addbulletprooftyres command (Config.ABPtyrescommand).
 
-**COnfig.RBPtoggle = (true/false)** - toggle on or off the /removebulletprooftyres command (Config.RBPtyrescommand).
+**Config.RBPtoggle = (true/false)** - toggle on or off the /removebulletprooftyres command (Config.RBPtyrescommand).
+
+-----
+
+**Config.Tyrefixcommand = ("Command")** - what the command will be for the wheelfix for example "command123" then wheelfix will be /command123.
+
+**Config.ABPtyrescommand = ("Command")** - what the command will be for the addbulletprooftyres for example "command123" then it will be /command123.
+
+**Config.RBPtyrescommand = ("Command")** - what the command will be for the removebulletprooftyres for example "command123" then it will be /command123.
+
+-----
+
+**Config.ABPFW = (true/false)** - toggles on or off the addbulletprooftyres (Config.ABPtyrescommand) command also fixing the tyres. (default = true)
+
+**Config.RBPFW = (true/false)** - toggles on or off the removebulletprooftyres (Config.RBPtyrescommand) command also fixing the tyres. (default = false)
+
+-----
+
+**Config.TyreSwap = ("item")** - what item will be used for the normal tyre swap.
+
+**Config.BpTyreSwap = ("item")** - what item will be used for the bulletproof tyre swap.
 
 -----
