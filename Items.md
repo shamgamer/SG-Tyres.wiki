@@ -13,6 +13,6 @@ this item is used when the player in a stopped vehicle to replace the tyres with
 
 Check out the wiki:
 
-https://github.com/shamgamer/SG-Tyres/wiki
+**https://github.com/shamgamer/SG-Tyres/wiki**
 
-https://github.com/shamgamer/SG-Tyres/wiki/Commands
+**https://github.com/shamgamer/SG-Tyres/wiki/Commands**
