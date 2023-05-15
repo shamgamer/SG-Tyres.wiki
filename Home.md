@@ -12,4 +12,6 @@ Check out the wiki:
 
 -----
 
-https://github.com/shamgamer/SG-Tyres/assets/63604663/808918f0-9d1f-4496-a679-cca604411b9c
+
+https://github.com/shamgamer/SG-Tyres/assets/63604663/4319393c-1597-4335-a3d7-3499b034e94d
+
