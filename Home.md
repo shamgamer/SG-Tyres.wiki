@@ -12,6 +12,8 @@ Check out the wiki:
 
 **https://github.com/shamgamer/SG-Tyres/wiki/Configs**
 
+**https://github.com/shamgamer/SG-Tyres/wiki/How-To-Install**
+
 -----
 
 
