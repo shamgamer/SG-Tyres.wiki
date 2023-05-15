@@ -15,3 +15,8 @@ this command changes the tyres to be bulletproof and fixes the tyres (can be dis
 this command changes the tyres to not be bulletproof and can fix the tyres (if enabled in config)
 
 ----------
+
+Check out the wiki:
+
+https://github.com/shamgamer/SG-Tyres/wiki
+
