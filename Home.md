@@ -10,6 +10,8 @@ Check out the wiki:
 
 **https://github.com/shamgamer/SG-Tyres/wiki/Items**
 
+**https://github.com/shamgamer/SG-Tyres/wiki/Configs**
+
 -----
 
 
