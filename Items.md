@@ -1,4 +1,7 @@
+Items Explained
+--------
 the script has 2 items the items can be toggled and changed via the config.
+
 --------
 
 **standard tyres kit** (**ntyre**)
