@@ -31,8 +31,8 @@ All configs explained
 
 -----
 
-**Config.TyreSwap = ("item")** - what item will be used for the normal tyre swap.
+**Config.TyreSwap = ("item")** - what item will be used for the normal tyre swap. (item must be in qb-core\shared\items.lua)
 
-**Config.BpTyreSwap = ("item")** - what item will be used for the bulletproof tyre swap.
+**Config.BpTyreSwap = ("item")** - what item will be used for the bulletproof tyre swap. (item must be in qb-core\shared\items.lua)
 
 -----
