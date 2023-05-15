@@ -18,6 +18,6 @@ this command changes the tyres to not be bulletproof and can fix the tyres (if e
 
 Check out the wiki:
 
-https://github.com/shamgamer/SG-Tyres/wiki
+**https://github.com/shamgamer/SG-Tyres/wiki**
 
-https://github.com/shamgamer/SG-Tyres/wiki/Items
+**https://github.com/shamgamer/SG-Tyres/wiki/Items**
