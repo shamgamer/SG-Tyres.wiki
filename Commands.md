@@ -20,3 +20,4 @@ Check out the wiki:
 
 https://github.com/shamgamer/SG-Tyres/wiki
 
+https://github.com/shamgamer/SG-Tyres/wiki/Items
