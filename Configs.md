@@ -17,11 +17,11 @@
 
 -----
 
-**Config.Tyrefixcommand = ("Command")** - what the command will be for the wheelfix for example "command123" then wheelfix will be /command123.
+**Config.Tyrefixcommand = ("Command")** - what the command will be for the wheelfix for example "command123" then wheelfix will be /command123. (default = "wheelfix")
 
-**Config.ABPtyrescommand = ("Command")** - what the command will be for the addbulletprooftyres for example "command123" then it will be /command123.
+**Config.ABPtyrescommand = ("Command")** - what the command will be for the addbulletprooftyres for example "command123" then it will be /command123. (default = "addbulletprooftyres")
 
-**Config.RBPtyrescommand = ("Command")** - what the command will be for the removebulletprooftyres for example "command123" then it will be /command123.
+**Config.RBPtyrescommand = ("Command")** - what the command will be for the removebulletprooftyres for example "command123" then it will be /command123. (default = "removebulletprooftyres")
 
 -----
 
