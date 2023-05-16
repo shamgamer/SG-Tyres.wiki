@@ -34,3 +34,5 @@ https://github.com/shamgamer/SG-Tyres/assets/63604663/15c7739e-8ee6-4a33-938f-4d
 -----
 
 **Now the script and the items should be installed on your server and should work after a server restart!**
+
+For help with the configs check out: https://github.com/shamgamer/SG-Tyres/wiki/Configs
