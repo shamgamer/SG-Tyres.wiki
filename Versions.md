@@ -22,7 +22,7 @@ Unreleased Versions:
 
 **sgtyres v0**
 
-unreleased early version with several bugs and without a lot of features.
+unreleased early version with several bugs and without a lot of features, it just somewhat works.
 
 -----
 
