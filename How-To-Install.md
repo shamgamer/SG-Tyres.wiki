@@ -8,3 +8,7 @@ https://github.com/shamgamer/SG-Tyres/assets/63604663/a08ad866-1643-4f39-a94f-d1
 -----
 
 **Step 2:** go to "Drive:\txData" in your file explorer, make sure to swap the "Drive" with the drive the server is in for example "C:" or "D:" or just find the txData file for your server.
+
+-----
+
+**Step 3:** Enter the "QBCoreFramework_46B3BD.base" then enter "resources" and at last enter "[qb]".
