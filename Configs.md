@@ -1,4 +1,4 @@
-**All configs explained** (work in progress)
+**All configs explained**
 -----
 
 -----
