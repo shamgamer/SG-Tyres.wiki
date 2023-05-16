@@ -15,4 +15,7 @@ https://github.com/shamgamer/SG-Tyres/assets/63604663/a08ad866-1643-4f39-a94f-d1
 
 -----
 
-**Step 4:** Open the zip file 
+**Step 4:** Open the zip file and drag the sg-tyres file to the [qb] file.
+
+https://github.com/shamgamer/SG-Tyres/assets/63604663/03ecf593-89dd-451d-9c9f-ba7658cb4b22
+
