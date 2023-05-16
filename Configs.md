@@ -36,3 +36,9 @@
 **Config.BpTyreSwap = ("item")** - what item will be used for the bulletproof tyre swap. (item must be in qb-core\shared\items.lua) (default = "bptyre")
 
 -----
+
+**Config.TSUDT = (true/false)** - toggles on or off the progressbar for the normal tyre swap.
+
+**Config.BPTSUDT = (true/false)** - toggles on or off the progressbar for the bullletproof tyre swap.
+
+-----
