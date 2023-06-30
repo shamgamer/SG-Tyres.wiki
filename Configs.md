@@ -3,9 +3,25 @@
 
 -----
 
-**Config.StartMSGT = (true/false)** - toggles on or off the message that is sent in the players console (f8) when the script is started.
+**Config.StartMSGT = (true/false)** - toggles on or off the message that is sent in the players console (f8) when the script is started. (default = true)
 
 **Config.StartMSG = ("Message")** - what message will be displayed in the players (f8) console when the script is started.
+
+-----
+
+**Config.FixtyreConsoleLog = (true/false)** - if players using the fix tyre command will log in the server console. (default = true)
+
+**Config.ABPtyreConsoleLog = (true/false)** - if players using the add bulletproof tyres command will log in the server console. (default = true)
+
+**Config.RBPtyreConsoleLog = (true/false)** - if players using the remove bulletproof tyres command will log in the server console. (default = true)
+
+**Config.NormaltyreSwapConsoleLog = (true/false)** - if players swaping tyres with the normal tyres kit item will log in server console. (default = true)
+
+**Config.BulletprooftyreSwapConsoleLog = (true/false)** - if players swaping tyres with the bulletproof tyres kit item will log in server console. (default = true)
+
+**Config.BPTyreSwapConsoleMSG = ("Message")** - the message that will appear in the server console if Config.BulletprooftyreSwapConsoleLog is enabled. (default = "BulletProof Tyre Swap")
+
+**Config.NormalTyreSwapConsoleMSG = ("Message")** - the message that will appear in the server console if Config.NormaltyreSwapConsoleLog is enabled. (default = "Normal Tyre Swap")
 
 -----
 
@@ -31,6 +47,20 @@
 
 -----
 
+**Config.FixTyreCommandDescription = ("description")** - The command description for the fixwheel command. (default = "Fixes Your Car's Tires (Admin only)")
+
+**Config.AddBulletproofTyresCommandDescription = ("description")** - The command description for the addbulletprooftyres command. (default = "Adds Bulletproofing To Your Car's Tires (Admin only)")
+
+**Config.RemoveBulletproofTyresCommandDescription = ("description")** - The command description for the removebulletprooftyres command. (default = "Removes Bulletproofing From Your Car's Tires (Admin only)")
+
+**Config.FixTyreCommandRequirement = ("admin"/"god")** - What permission level is needed to use the Fixwheels command. (default = "admin")
+
+**Config.AddBulletproofTyreCommandRequirement = ("admin"/"god")** - What permission level is needed to use the addbulletprooftyres command. (default = "admin")
+
+**Config.RemoveBulletproofTyreCommandRequirement = ("admin"/"god")** - What permission level is needed to use the removebulletprooftyres command. (default = "admin")
+
+-----
+
 **Config.TyreSwap = ("item")** - what item will be used for the normal tyre swap. (item must be in qb-core\shared\items.lua) (default = "ntyre")
 
 **Config.BpTyreSwap = ("item")** - what item will be used for the bulletproof tyre swap. (item must be in qb-core\shared\items.lua) (default = "bptyre")
@@ -43,9 +73,9 @@
 
 -----
 
-**Config.TSUD** = (INT in MS) - How much time in miliseconds will it take for the progressbar to finish and to install the tyres. (default = 10000).
+**Config.TSUD = (INT in MS)** - How much time in miliseconds will it take for the progressbar to finish and to install the tyres. (default = 10000).
 
-**Config.BPTSUD** = (INT in MS) - How much time in miliseconds will it take for the progressbar to finish and to install the bulletproof tyres. (default = 10000).
+**Config.BPTSUD = (INT in MS)** - How much time in miliseconds will it take for the progressbar to finish and to install the bulletproof tyres. (default = 10000).
 
 -----
 
@@ -84,5 +114,17 @@
 **Config.NRTIBP = (true/false)** -- If the standard tyre swap will REMOVE bulletproofing (true = remove bulletproof) (defualt = true).
 
 **Config.BPRTIBP = (true/false)** -- If the bulletproof tyre swap will ADD bulletproofing (true = add bulletproof) (defualt = true).
+
+-----
+
+**Config.Nfixtyremustbestopped = (true/false)** - if using the normal tyres swap item will require the car to be stopped. (default = true)
+
+**Config.BPfixtyremustbestopped = (true/false)** - if using the bulletproof tyres swap item will require the car to be stopped. (default = true)
+
+-----
+
+**Config.NSwapOnlyWhenNeeded = (true/false)** -- when true you can only swap tyres with the normal tyre swap when the tyres are burst or are bulletproof. when false you can use it allways. (default = true)
+
+**Config.BPSwapOnlyWhenNeeded = (true/false)** -- when true you can only swap tyres with the bulletproof tyre swap when the tyres are burst or are not bulletproof. when false you can use it allways. (default = true)
 
 -----
