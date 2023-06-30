@@ -25,11 +25,11 @@
 
 -----
 
-**Config.TFtoggle = (true/false)** - toggle on or off the /wheelfix command (Config.Tyrefixcommand).
+**Config.TFtoggle = (true/false)** - toggle on or off the /wheelfix command (Config.Tyrefixcommand). (default = true)
 
-**Config.ABPtoggle =  (true/false)** - toggle on or off the /addbulletprooftyres command (Config.ABPtyrescommand).
+**Config.ABPtoggle =  (true/false)** - toggle on or off the /addbulletprooftyres command (Config.ABPtyrescommand). (default = true)
 
-**Config.RBPtoggle = (true/false)** - toggle on or off the /removebulletprooftyres command (Config.RBPtyrescommand).
+**Config.RBPtoggle = (true/false)** - toggle on or off the /removebulletprooftyres command (Config.RBPtyrescommand). (default = true)
 
 -----
 
